@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Swaraj Abane | MBBS Student</title>
+  <meta name="description" content="Swaraj Abane — MBBS student at Seth GSMC & KEM Hospital. Interests: Medicine, Cardiology, Orthopaedics, Neurology. Research portfolio and blog placeholder." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#60a5fa;
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,#05060a 0%, #071026 100%); color:#e6eef8}
+    .container{max-width:1000px;margin:36px auto;padding:28px}
+    header{display:flex;align-items:center;gap:18px}
+    .avatar{width:92px;height:92px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7dd3fc);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#04263b}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin:6px 0 0}
+
+    nav{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
+    .btn{background:var(--glass);border:1px solid rgba(255,255,255,0.04);padding:8px 12px;border-radius:10px;color:var(--accent);text-decoration:none;font-weight:600;font-size:14px}
+
+    main{display:grid;grid-template-columns:1fr 340px;gap:22px;margin-top:22px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:var(--radius);box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+
+    .about h2,.projects h2,.blog h2{margin-top:0}
+    .about p{color:var(--muted)}
+    .interests{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .chip{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);padding:8px 10px;border-radius:10px;font-weight:600}
+
+    .projects-list{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+    .project{padding:12px;border-radius:10px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.02)}
+    .project h3{margin:0 0 6px 0;font-size:16px}
+    .muted{color:var(--muted);font-size:14px}
+
+    .blog-excerpt{margin-top:12px}
+    .blog-excerpt h3{margin:0 0 6px}
+
+    .contact p{margin:6px 0;color:var(--muted)}
+    .contact a{color:var(--accent);text-decoration:none;font-weight:600}
+
+    footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
+
+    @media (max-width:900px){
+      main{grid-template-columns:1fr}
+      header{flex-direction:row}
+    }
+
+    .hint{margin-top:12px;color:var(--muted);font-size:13px}
+    .deploy{position:fixed;right:18px;bottom:18px;background:var(--accent);color:#04263b;padding:12px 14px;border-radius:999px;font-weight:700;box-shadow:0 8px 30px rgba(96,165,250,0.12);text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">SA</div>
+      <div>
+        <h1>Swaraj Abane</h1>
+        <p class="lead">MBBS student at Seth GSMC & KEM Hospital — interested in research and growing my professional network.</p>
+        <nav>
+          <a class="btn" href="#about">About</a>
+          <a class="btn" href="#projects">Research</a>
+          <a class="btn" href="#blog">Ideas</a>
+          <a class="btn" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card about" id="about">
+          <h2>About</h2>
+          <p>I am an MBBS student at Seth GS Medical College &amp; KEM Hospital with interests in medicine, cardiology, orthopaedics, and neurology. I am passionate about research, clinical learning, and building connections that lead to collaboration.</p>
+
+          <div style="margin-top:12px">
+            <strong>Areas of interest</strong>
+            <div class="interests">
+              <div class="chip">Medicine</div>
+              <div class="chip">Cardiology</div>
+              <div class="chip">Orthopaedics</div>
+              <div class="chip">Neurology</div>
+            </div>
+          </div>
+
+          <div class="hint">Tip: To update your name, bio, or interests, open this HTML file in a text editor and change the text inside the &lt;h1&gt; &amp; &lt;p&gt; tags.</div>
+        </div>
+
+        <div class="card projects" id="projects">
+          <h2>Research & Projects</h2>
+          <p class="muted">Placeholder — add your projects, posters, presentations, audits, or publications here.</p>
+
+          <div class="projects-list">
+            <div class="project">
+              <h3>Project / Paper Title (Placeholder)</h3>
+              <div class="muted">Short description or role — year</div>
+            </div>
+            <div class="project">
+              <h3>Project / Poster (Placeholder)</h3>
+              <div class="muted">Short description or role — year</div>
+            </div>
+          </div>
+
+          <div class="hint">When ready, replace the placeholder blocks with your real projects. Use markdown-style text or small paragraphs.</div>
+        </div>
+
+        <div class="card blog" id="blog">
+          <h2>Ideas & Blog</h2>
+          <p class="muted"></p>
+
+          <div class="blog-excerpt">
+            <h3></h3>
+            <p class="muted"></p>
+          </div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card contact" id="contact">
+          <h2>Contact</h2>
+          <p class="muted">Email: <a href="mailto:abaneswaraj@gmail.com">abaneswaraj@gmail.com</a></p>
+          <p class="muted">LinkedIn: <a href="https://linkedin.com/in/SwarajAbane" target="_blank">linkedin.com/in/SwarajAbane</a></p>
+
+          <div style="margin-top:12px">
+            <strong>Quick actions</strong>
+            <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+              <a class="btn" href="#projects">Edit Projects</a>
+              <a class="btn" href="#blog">Write Post</a>
+            </div>
+          </div>
+
+          <div class="hint">You can add more contact links (e.g., ResearchGate, Twitter) in this section later.</div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>About this page</h3>
+          <p class="muted">This is a free, single-file static website you can host on GitHub Pages or Netlify. It's lightweight, mobile-friendly, and easy to update.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      Built for <strong>Swaraj Abane</strong> — MBBS student at Seth GSMC &amp; KEM Hospital. Template is free to use and customise.
+    </footer>
+  </div>
+
+  <a class="deploy" href="#contact" title="Deployment help">Deploy</a>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target){e.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'});}
+      })
+    })
+  </script>
+</body>
+</html>
